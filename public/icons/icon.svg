@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="GhostSeal">
+  <rect width="512" height="512" rx="112" fill="#05070b"/>
+  <path d="M256 74 383 136v103c0 91-52 156-127 199-75-43-127-108-127-199V136L256 74Z" fill="#08131d" stroke="#8df8ff" stroke-width="16"/>
+  <path d="M180 247c0-45 31-83 76-83s76 38 76 83v69c0 19-15 34-34 34h-84c-19 0-34-15-34-34v-69Z" fill="#101e2b" stroke="#8df8ff" stroke-width="14"/>
+  <path d="M215 250c0-25 17-48 41-48s41 23 41 48" fill="none" stroke="#a88cff" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="256" cy="284" r="18" fill="#8df8ff"/>
+  <path d="M256 302v34" stroke="#8df8ff" stroke-width="14" stroke-linecap="round"/>
+</svg>
